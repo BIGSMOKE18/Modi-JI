@@ -1,0 +1,6 @@
+{
+  "name": "Modi Ji Subway Surfer",
+  "description": "A vibrant 3D endless runner featuring Modi Ji sprinting across subway railway tracks, dodging oncoming trains, riding hoverboards, jetpacks, and super sneakers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
